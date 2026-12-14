@@ -10,9 +10,9 @@
 
 ## 2. 프로젝트 확인 링크
 
-- [Notion 프로젝트 페이지](주소 입력)
-- [콘텐츠 입력 폼](주소 입력)
-- [콘텐츠 생성 결과 데이터베이스](주소 입력)
+- [Notion 프로젝트 페이지]https://app.notion.com/p/AI-4365d675a607803a88e4fa09d4356ed1
+- [콘텐츠 입력 폼]https://five-anemone-f93.notion.site/4365d675a60780a6abdfe0e23de557da
+- [콘텐츠 생성 결과 데이터베이스]https://app.notion.com/p/AI-4365d675a607803a88e4fa09d4356ed1?source=copy_link
 
 ## 3. 사용 도구
 
